@@ -39,8 +39,8 @@ fastapi = "^0.115.12"
 uvicorn = {extras = ["standard"], version = "^0.34.1"}
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.3.5"
-black = "^25.1.0"
+pytest = ">=8.3.5,<10.0.0"
+black = ">=25.1,<27.0"
 pre-commit = "^4.2.0"
 
 [tool.black]
